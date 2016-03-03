@@ -1,4 +1,4 @@
-# Welcome to the work shop rover wiki!
+# Welcome to the workshop rover wiki!
 The aim of this is to create a rover that can be use as a cheap teaching aid. blah blah blah...
 The rover is custom designed by the students at UQ robotics.
 
