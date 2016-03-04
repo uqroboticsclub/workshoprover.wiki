@@ -2,6 +2,8 @@
 The aim of this is to create a rover that can be use as a cheap teaching aid. blah blah blah...
 The rover is custom designed by the students at UQ robotics.
 
+Parts list [here](https://octopart.com/bom-lookup/CQZI3CgU)
+
 build guide [here](https://github.com/uqroboticsclub/workshoprover/wiki/Build-Guide) -empty  
 
 
